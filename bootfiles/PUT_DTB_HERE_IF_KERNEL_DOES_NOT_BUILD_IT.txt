@@ -1,0 +1,1 @@
+If kernel build does not make DTB, put tegra30-microsoft-surface-rt-efi.dtb here.

@@ -1,0 +1,16 @@
+
+Target hardware:
+Microsoft Surface RT = NVIDIA Tegra 3, ARMv7.
+
+The old QEMU ISO was i386. That was only learning.
+This package moves to ARM Surface RT boot structure.
+
+First real Surface RT goal:
+Surface RT boots USB -> LegoRetroOS text launcher appears.
+
+Then:
+Add framebuffer graphics.
+Then:
+Add Little RBC platformer/simulator.
+Then:
+Add audio/Bluetooth/Wi-Fi work.
